@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="World Geography semester exam prep, flashcards, quizzes, map practice, and exam simulation.">
+  <link rel="icon" href="data:,">
+  <title>World Geography Exam Prep</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to main content</a>
+  <header>
+    <h1>World Geography Final Exam Prep</h1>
+    <p>Climate <span>&bull;</span> Population <span>&bull;</span> Migration <span>&bull;</span> Colonialism <span>&bull;</span> Development <span>&bull;</span> Trade</p>
+  </header>
+
+  <main class="container" id="mainContent">
+    <nav class="home-view" id="homeView" aria-label="Study options">
+      <button class="card" type="button" data-action="quiz">
+        <span class="card-icon" aria-hidden="true">&#10004;</span>
+        <span>
+          <strong>Practice Quiz</strong>
+          <small>Random multiple-choice and fill-in-the-blank questions.</small>
+        </span>
+      </button>
+      <button class="card" type="button" data-action="exam">
+        <span class="card-icon" aria-hidden="true">&#9998;</span>
+        <span>
+          <strong>70 Question Exam</strong>
+          <small>Semester exam simulation with final score.</small>
+        </span>
+      </button>
+      <button class="card" type="button" data-action="flashcards">
+        <span class="card-icon" aria-hidden="true">&#9638;</span>
+        <span>
+          <strong>Flashcards</strong>
+          <small>Review key terms one card at a time.</small>
+        </span>
+      </button>
+      <button class="card" type="button" data-action="study">
+        <span class="card-icon" aria-hidden="true">&#9776;</span>
+        <span>
+          <strong>Study Guide</strong>
+          <small>Review the major course concepts.</small>
+        </span>
+      </button>
+      <button class="card" type="button" data-action="maps">
+        <span class="card-icon" aria-hidden="true">&#127758;</span>
+        <span>
+          <strong>Map Practice</strong>
+          <small>Africa, North America, Central America, and South America.</small>
+        </span>
+      </button>
+    </nav>
+
+    <section id="appView" class="app-view" aria-live="polite"></section>
+  </main>
+
+  <script src="questions.js"></script>
+  <script src="flashcards.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
